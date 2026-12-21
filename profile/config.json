@@ -1,0 +1,115 @@
+{
+  "username": "cidtheshadow",
+  "shortName": "TANUSH",
+  "role": "CS undergrad bridging applied ML research & low-latency C++/Python systems",
+  "location": "Ludhiana, India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "message": "feat: 8-bit quantized vector search (0.28ms, 100% Recall@10)",
+      "date": "today"
+    },
+    {
+      "message": "chore: leading GDG On Campus SLIET (500+ members)",
+      "date": "this week"
+    },
+    {
+      "message": "release: shipped Madhuram fest portal (1k+ concurrent users)",
+      "date": "last month"
+    },
+    {
+      "message": "init: authored LeetCode problem 'Largest Digit Product'",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "Scikit-learn", "icon": "scikitlearn" },
+    { "name": "SQL", "icon": "postgresql" },
+    { "name": "AWS", "icon": "aws" },
+    { "name": "Ubuntu", "icon": "ubuntu" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Arduino", "icon": "arduino" }
+  ],
+  "projects": [
+    {
+      "name": "Quantized Vector Engine",
+      "url": "https://github.com/cidtheshadow",
+      "description": "8-bit Scalar Quantization retrieval pipeline cutting memory 75% at 0.28ms query latency.",
+      "language": "C++ / Python",
+      "tags": ["sq8", "vector-search", "nlp"]
+    },
+    {
+      "name": "Madhuram Fest Portal",
+      "url": "https://github.com/cidtheshadow",
+      "description": "SLIET flagship cultural fest platform serving 1,000+ concurrent users with zero downtime.",
+      "language": "TypeScript",
+      "tags": ["react", "ui-ux", "1k-users"]
+    },
+    {
+      "name": "Obstacle-Detection System",
+      "url": "https://github.com/cidtheshadow",
+      "description": "Arduino ultrasonic sensing prototype with sub-100ms detection for visually impaired users.",
+      "language": "C++",
+      "tags": ["arduino", "embedded", "sub-100ms"]
+    },
+    {
+      "name": "Anos",
+      "url": "https://github.com/cidtheshadow/Anos",
+      "description": "Native macOS productivity companion that closes distracting tabs with a phantom strike.",
+      "language": "TypeScript",
+      "tags": ["tauri", "rust", "macos"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@tanushsingla",
+      "url": "https://instagram.com/tanushsingla",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@cidtheshadow",
+      "url": "https://github.com/cidtheshadow",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "tanushsingla",
+      "url": "https://linkedin.com/in/tanushsingla",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "iamtanushsingla@gmail.com",
+      "url": "mailto:iamtanushsingla@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "shades": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "shades": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
